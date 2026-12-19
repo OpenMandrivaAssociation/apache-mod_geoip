@@ -6,10 +6,10 @@
 Summary:	Module for apache (2.0.x) to use the GeoIP database
 Name:		apache-%{mod_name}
 Version:	1.2.10
-Release:	1
+Release:	2
 Group:		System/Servers
 License:	GPL
-URL:		https://www.maxmind.com/app/mod_geoip
+URL:		https://github.com/maxmind/geoip-api-mod_geoip2
 Source0:	https://github.com/maxmind/geoip-api-mod_geoip2/archive/%{version}.tar.gz
 Requires(pre): rpm-helper
 Requires(postun): rpm-helper
